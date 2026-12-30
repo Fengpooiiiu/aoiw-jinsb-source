@@ -2,9 +2,9 @@
  "name": "Aoiw",
  "description": "Tweaks by Aoiw for jinsb.",
  "packages": [
-  { "id": "aoiw.dockalpha", "name": "DockAlpha", "version": "1.1", "author": "Aoiw", "description": "Dock transparency slider.", "section": "Home Screen", "file": "packages/aoiw.dockalpha-1.1.json", "sha256": "622705a1b4a53401f6ff3f7e8662d22415e1ca9cb0a84e39bc84cb7d5aa51bb0", "icon": "icons/aoiw.dockalpha.png" },
-  { "id": "aoiw.labelalpha", "name": "LabelAlpha", "version": "1.1", "author": "Aoiw", "description": "App label transparency slider.", "section": "Home Screen", "file": "packages/aoiw.labelalpha-1.1.json", "sha256": "6d2a6e286520f8bc99766a5bdd1bb146fbf1f77e7716447ce80271770a71a191", "icon": "icons/aoiw.labelalpha.png" },
-  { "id": "aoiw.snowfall", "name": "Snowfall", "version": "1.1", "author": "Aoiw", "description": "Snow falling over the Home Screen.", "section": "Home Screen", "file": "packages/aoiw.snowfall-1.1.json", "sha256": "7b19088c87df940754a7bf38b7a914a5792284baab5d7395c07025c783a1498f", "icon": "icons/aoiw.snowfall.png" }
+  { "id": "aoiw.dockalpha", "name": "DockAlpha", "version": "1.1", "author": "Aoiw", "description": "Dock transparency slider.", "section": "Home Screen", "file": "packages/aoiw.dockalpha-1.1.json", "sha256": "a1567d5b32afe7f9943c369c4ba873270208a2b1d1f1bdd7ef1aee26960998cd", "icon": "icons/aoiw.dockalpha.png" },
+  { "id": "aoiw.labelalpha", "name": "LabelAlpha", "version": "1.1", "author": "Aoiw", "description": "App label transparency slider.", "section": "Home Screen", "file": "packages/aoiw.labelalpha-1.1.json", "sha256": "9c67732327c65cc0656b15bf0c043d2a3f9cf1650b41098133ae111d62a05d6c", "icon": "icons/aoiw.labelalpha.png" },
+  { "id": "aoiw.snowfall", "name": "Snowfall", "version": "1.1", "author": "Aoiw", "description": "Snow falling over the Home Screen.", "section": "Home Screen", "file": "packages/aoiw.snowfall-1.1.json", "sha256": "43665fa945a0b2f2929f8758d586bc8b0876d63f640d81c1b86e582b0805001c", "icon": "icons/aoiw.snowfall.png" }
  ],
  "icon": "icon.png"
 }
