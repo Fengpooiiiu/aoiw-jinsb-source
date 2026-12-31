@@ -14,15 +14,15 @@
    "icon": "icons/aoiw.dockalpha.png"
   },
   {
-   "id": "aoiw.duostatusbar",
-   "name": "Duo Status Bar",
-   "version": "2.0",
+   "id": "aoiw.dynamicisland",
+   "name": "Dynamic Island",
+   "version": "1.0",
    "author": "Aoiw",
    "description": "Dynamic Island style status pill in the notch: time, signal, Wi-Fi and battery.",
    "section": "Status Bar",
-   "file": "packages/aoiw.duostatusbar-2.0.json",
-   "sha256": "3622991d412e06bd79c810a69e54603022dcf51d71ed3edbee63dee292479fd2",
-   "icon": "icons/aoiw.duostatusbar.png"
+   "file": "packages/aoiw.dynamicisland-1.0.json",
+   "sha256": "c36fc58e3823ef45cf3a2c2063e79c08f1ee6d150f8172f8fdbe6a0cea627e63",
+   "icon": "icons/aoiw.dynamicisland.png"
   },
   {
    "id": "aoiw.labelalpha",
