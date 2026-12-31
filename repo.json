@@ -16,12 +16,12 @@
   {
    "id": "aoiw.duostatusbar",
    "name": "Duo Status Bar",
-   "version": "1.0",
+   "version": "1.1",
    "author": "Aoiw",
-   "description": "iPhone Duo style status bar: time on the left half, signal, Wi-Fi and battery grouped on the right half.",
+   "description": "iPhone Duo style status module: time above battery and Wi-Fi, top-right vertical stack.",
    "section": "Status Bar",
-   "file": "packages/aoiw.duostatusbar-1.0.json",
-   "sha256": "eda9a40b20833a0b29df8741b36733da3b160a74e09d16dde8590ad6c1d63d87",
+   "file": "packages/aoiw.duostatusbar-1.1.json",
+   "sha256": "e05df715cd558672d9aaa688e0b192459d68aae49b88b52d64572064ea52ffc4",
    "icon": "icons/aoiw.duostatusbar.png"
   },
   {
