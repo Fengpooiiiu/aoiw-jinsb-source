@@ -1,6 +1,6 @@
 {
  "name": "Fengpooiiiu 的源",
- "description": "个人自用的 jinsb 源：只留 Snowfall（下雪）。插件原作者 Aoiw。",
+ "description": "个人自用的 jinsb 源：Snowfall（下雪）+ Whale Pet（鲸鱼娘桌宠）。",
  "icon": "icon.png",
  "packages": [
   {
@@ -13,6 +13,17 @@
    "file": "packages/snowfall-1.2.json",
    "sha256": "bd5aeae03ef061bf67c39427394975f4e36bba470a5e575b24207f65cc9ca47a",
    "icon": "icons/snowfall.png"
+  },
+  {
+   "id": "aoiw.whalepet",
+   "name": "Whale Pet",
+   "version": "1.0",
+   "author": "Fengpooiiiu",
+   "description": "鲸鱼娘桌宠（点按换表情、气泡、拖动）",
+   "section": "Home Screen",
+   "file": "packages/whalepet-1.0.json",
+   "sha256": "d9126f9d327d7b61342f2b31d42cfedf594564368d436d935ca9e8788047a0d4",
+   "icon": "icons/whalepet.png"
   }
  ]
 }
