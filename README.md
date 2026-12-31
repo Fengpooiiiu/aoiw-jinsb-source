@@ -1,18 +1,19 @@
-# Aoiw — jinsb tweak source
+# Fengpooiiiu 的 jinsb 源
 
-Tweaks by Aoiw for [jinsb](https://github.com/34306/jinsb), iOS 27.0–27.2.1.
+基于 [AoiwWSG/aoiw-jinsb-source](https://github.com/AoiwWSG/aoiw-jinsb-source) 的 jinsb 插件源，只保留一个插件，并修正了原源里过期的校验值。
 
-Add this source in jinsb → Sources → + :
+在 jinsb → 源 → + 添加：
 
-    https://aoiwwsg.github.io/aoiw-jinsb-source/
+    https://raw.githubusercontent.com/Fengpooiiiu/aoiw-jinsb-source/main/repo.json
 
-## Tweaks
+## 插件
 
-- **Snowfall** — snow falling over the Home Screen. Snowflake count and fall speed sliders.
-- **DockAlpha** — dock transparency slider.
-- **LabelAlpha** — app label transparency slider.
+- **Snowfall** — 主屏飘雪，雪片数量、下落速度可调。
 
-## Licence
+## 版权与许可
+
+Snowfall 的原作者是 Aoiw，原仓库：https://github.com/AoiwWSG/aoiw-jinsb-source
+本仓库只做了三件事：修正过期校验值、改源名称和图标、去掉其他插件。插件本身由 Aoiw 编写。
 
 Copyright (C) 2026 Aoiw
 
