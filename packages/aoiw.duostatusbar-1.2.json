@@ -1,0 +1,27 @@
+{
+ "id": "aoiw.duostatusbar",
+ "name": "Duo Status Bar",
+ "version": "1.2",
+ "author": "Aoiw",
+ "description": "iPhone Duo style status module: time above battery and Wi-Fi, top-right vertical stack.",
+ "section": "Status Bar",
+ "prefs": [
+  {
+   "default": true,
+   "key": "percent",
+   "kind": "switch",
+   "title": "Battery percent"
+  },
+  {
+   "default": "",
+   "key": "carrier",
+   "kind": "text",
+   "title": "Carrier text (blank = none)"
+  },
+  {
+   "kind": "note",
+   "title": "Switch off to bring the original status bar back."
+  }
+ ],
+ "script": "// Duo Status Bar by Aoiw\n// Real iPhone Duo layout: top-right vertical module, time above a\n// circular battery/cellular indicator. Hides native items, draws its own.\nlet on = true;\nlet bar = null, timeLabel = null, battLabel = null, wifiLabel = null;\n\nconst NATIVE = [\"STUIStatusBarStringView\", \"STUIStatusBarBatteryView\",\n  \"STUIStatusBarStaticBatteryView\", \"STUIStatusBarCellularSignalView\",\n  \"STUIStatusBarCellularSignalIconView\", \"STUIStatusBarWifiSignalView\",\n  \"STUIStatusBarWifiSignalIconView\", \"STUIStatusBarIndicatorView\",\n  \"STUIStatusBarImageView\"];\n\nfunction hideNative(hide) {\n  for (const name of NATIVE) {\n    for (const v of views(name)) {\n      try { v.setAlpha_(hide ? 0 : 1); } catch (e) {}\n    }\n  }\n}\n\nfunction topWindow() {\n  // Attach inside the status bar's own window so the overlay sits on top.\n  for (const name of NATIVE) {\n    const v = views(name)[0];\n    if (!v) continue;\n    let cur = v;\n    for (let i = 0; i < 12 && cur; i++) {\n      try { if (String(cur.class()).includes(\"Window\")) return cur; } catch (e) {}\n      cur = cur.superview();\n    }\n  }\n  return views(\"UIWindow\")[0] || null;\n}\n\nfunction battery() {\n  try {\n    const dev = cls(\"UIDevice\").currentDevice();\n    dev.setBatteryMonitoringEnabled_(true);\n    const level = dev.batteryLevel();\n    if (level < 0) return { pct: \"\", bolt: \"\" };\n    return { pct: Math.round(level * 100) + \"%\", bolt: dev.batteryState() === 2 ? \"⚡\" : \"\" };\n  } catch (e) { return { pct: \"\", bolt: \"\" }; }\n}\n\nfunction refresh() {\n  if (!bar) return;\n  const d = new Date();\n  timeLabel.setText_(d.getHours() + \":\" + (\"0\" + d.getMinutes()).slice(-2));\n  const b = battery();\n  battLabel.setText_((pref(\"percent\") === false ? \"\" : b.pct + \" \") + b.bolt + \"◉\");\n  const carrier = String(pref(\"carrier\") || \"\").trim();\n  wifiLabel.setText_((carrier ? carrier + \" \" : \"\") + \"▂▄▆ Wi-Fi\");\n}\n\nfunction label(frame, size, bold) {\n  const l = cls(\"UILabel\").alloc().initWithFrame_(frame);\n  l.setFont_(bold ? cls(\"UIFont\").boldSystemFontOfSize_(size)\n                  : cls(\"UIFont\").systemFontOfSize_(size));\n  l.setTextColor_(cls(\"UIColor\").whiteColor());\n  l.setTextAlignment_(2);\n  l.setUserInteractionEnabled_(false);\n  return l;\n}\n\nfunction setup() {\n  const screen = cls(\"UIScreen\").mainScreen().bounds();\n  const W = screen[2];\n  const win = topWindow();\n  if (!win) { log(\"Duo Status Bar: no window yet\"); return; }\n\n  // Vertical module hugging the top-right corner, like the Duo inner display.\n  bar = cls(\"UIView\").alloc().initWithFrame_([W - 118, 6, 104, 74]);\n  bar.setUserInteractionEnabled_(false);\n  bar.setBackgroundColor_(cls(\"UIColor\").clearColor());\n\n  timeLabel = label([0, 0, 104, 24], 17, true);\n  battLabel = label([0, 24, 104, 22], 14, true);\n  wifiLabel = label([0, 46, 104, 20], 12, false);\n  bar.addSubview_(timeLabel);\n  bar.addSubview_(battLabel);\n  bar.addSubview_(wifiLabel);\n\n  win.addSubview_(bar);\n  try { win.bringSubviewToFront_(bar); } catch (e) {}\n  refresh();\n  log(\"Duo Status Bar on\", W);\n}\n\nfor (const name of NATIVE) {\n  try {\n    hook(name, \"setAlpha:\", (self, orig, a) => { orig(on ? 0 : a); });\n  } catch (e) {}\n}\nsetup();\nevery(1, () => {\n  if (!bar) { setup(); return; }\n  bar.setHidden_(!on);\n  if (!on) return;\n  hideNative(true);\n  refresh();\n});\nonPrefs(() => refresh());\nonSwitch(state => {\n  on = state;\n  if (bar) bar.setHidden_(!on);\n  hideNative(on);\n});\n"
+}
