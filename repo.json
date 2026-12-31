@@ -1,51 +1,8 @@
 {
- "name": "Aoiw",
- "description": "Tweaks by Aoiw for jinsb.",
+ "name": "Fengpooiiiu 的源",
+ "description": "个人自用的 jinsb 源：只留 Snowfall（下雪）。插件原作者 Aoiw。",
+ "icon": "icon.png",
  "packages": [
-  {
-   "id": "aoiw.dockalpha",
-   "name": "DockAlpha",
-   "version": "1.1",
-   "author": "Aoiw",
-   "description": "Dock transparency slider.",
-   "section": "Home Screen",
-   "file": "packages/aoiw.dockalpha-1.1.json",
-   "sha256": "a1567d5b32afe7f9943c369c4ba873270208a2b1d1f1bdd7ef1aee26960998cd",
-   "icon": "icons/aoiw.dockalpha.png"
-  },
-  {
-   "id": "aoiw.duohome",
-   "name": "Duo Home",
-   "version": "1.1",
-   "author": "Aoiw",
-   "description": "iPhone Duo style home screen: vertical dock on the right edge, snowfall, big clock top-left.",
-   "section": "Home Screen",
-   "file": "packages/aoiw.duohome-1.1.json",
-   "sha256": "45ad75d53aae76b83a8cdda1a838c0f384f5384106f7b5e1666a814cbf5c97a6",
-   "icon": "icons/aoiw.duohome.png"
-  },
-  {
-   "id": "aoiw.dynamicisland",
-   "name": "Dynamic Island",
-   "version": "1.0",
-   "author": "Aoiw",
-   "description": "Dynamic Island style status pill in the notch: time, signal, Wi-Fi and battery.",
-   "section": "Status Bar",
-   "file": "packages/aoiw.dynamicisland-1.0.json",
-   "sha256": "c36fc58e3823ef45cf3a2c2063e79c08f1ee6d150f8172f8fdbe6a0cea627e63",
-   "icon": "icons/aoiw.dynamicisland.png"
-  },
-  {
-   "id": "aoiw.labelalpha",
-   "name": "LabelAlpha",
-   "version": "1.1",
-   "author": "Aoiw",
-   "description": "App label transparency slider.",
-   "section": "Home Screen",
-   "file": "packages/aoiw.labelalpha-1.1.json",
-   "sha256": "9c67732327c65cc0656b15bf0c043d2a3f9cf1650b41098133ae111d62a05d6c",
-   "icon": "icons/aoiw.labelalpha.png"
-  },
   {
    "id": "aoiw.snowfall",
    "name": "Snowfall",
@@ -53,10 +10,9 @@
    "author": "Aoiw",
    "description": "Snow falling over the Home Screen.",
    "section": "Home Screen",
-   "file": "packages/aoiw.snowfall-1.1.json",
+   "file": "packages/snowfall-1.1.json",
    "sha256": "43665fa945a0b2f2929f8758d586bc8b0876d63f640d81c1b86e582b0805001c",
-   "icon": "icons/aoiw.snowfall.png"
+   "icon": "icons/snowfall.png"
   }
- ],
- "icon": "icon.png"
+ ]
 }
