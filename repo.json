@@ -6,23 +6,23 @@
   {
    "id": "aoiw.snowfall",
    "name": "Snowfall",
-   "version": "1.4",
+   "version": "1.5",
    "author": "Aoiw",
    "description": "Snow falling over the Home Screen (soft particles, follows rotation)",
    "section": "Home Screen",
    "file": "packages/snowfall-1.2.json",
-   "sha256": "d351812f47566a62440a4a475d84c2605f91840dfa51996893c9b22a077beaf7",
+   "sha256": "99dbcc210ea20c907f899c8ef782bbc950d72e06e979a0a8ac94cc3b7b9c2247",
    "icon": "icons/snowfall.png"
   },
   {
    "id": "aoiw.whalepet",
    "name": "Whale Pet",
-   "version": "1.4",
+   "version": "1.5",
    "author": "Fengpooiiiu",
-   "description": "鲸鱼娘桌宠（点按换表情、气泡、拖动；1.4 跟桌面一起旋转）",
+   "description": "鲸鱼娘桌宠（桌面显示、跟桌面旋转；1.5 去掉触摸钩子，修复主屏滑不动）",
    "section": "Home Screen",
    "file": "packages/whalepet-1.0.json",
-   "sha256": "b4e9013dd2ba4373df0d2bcc95976ce89bebf28947877f182ff231307e20e14c",
+   "sha256": "cf84b65242e47452cdccb760d241f07dfc72190e070041e703d63ab0d7d45a6f",
    "icon": "icons/whalepet.png"
   }
  ]
