@@ -16,12 +16,12 @@
   {
    "id": "aoiw.duohome",
    "name": "Duo Home",
-   "version": "1.0",
+   "version": "1.1",
    "author": "Aoiw",
    "description": "iPhone Duo style home screen: vertical dock on the right edge, snowfall, big clock top-left.",
    "section": "Home Screen",
-   "file": "packages/aoiw.duohome-1.0.json",
-   "sha256": "7a1d1c44c10f8dc2f33913fbde6ac6cd10fac989f82685793901ffdad8ac9fe5",
+   "file": "packages/aoiw.duohome-1.1.json",
+   "sha256": "45ad75d53aae76b83a8cdda1a838c0f384f5384106f7b5e1666a814cbf5c97a6",
    "icon": "icons/aoiw.duohome.png"
   },
   {
