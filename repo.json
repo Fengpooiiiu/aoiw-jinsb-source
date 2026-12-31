@@ -17,12 +17,12 @@
   {
    "id": "aoiw.whalepet",
    "name": "Whale Pet",
-   "version": "1.2",
+   "version": "1.3",
    "author": "Fengpooiiiu",
-   "description": "鲸鱼娘桌宠（点按换表情、气泡、拖动；1.2 修窗口与触摸）",
+   "description": "鲸鱼娘桌宠（点按换表情、气泡、拖动；1.3 只在桌面显示）",
    "section": "Home Screen",
    "file": "packages/whalepet-1.0.json",
-   "sha256": "4d07adda7a646b558ff79ced41cae9716b3d5e283fff35a9278c6c93dbc4a46a",
+   "sha256": "e12a297b538ad8540d0393921e3765b5b4a4d377a5869bb76c049ca141c7ddd8",
    "icon": "icons/whalepet.png"
   }
  ]
