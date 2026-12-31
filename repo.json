@@ -16,12 +16,12 @@
   {
    "id": "aoiw.duostatusbar",
    "name": "Duo Status Bar",
-   "version": "1.2",
+   "version": "2.0",
    "author": "Aoiw",
-   "description": "iPhone Duo style status module: time above battery and Wi-Fi, top-right vertical stack.",
+   "description": "Dynamic Island style status pill in the notch: time, signal, Wi-Fi and battery.",
    "section": "Status Bar",
-   "file": "packages/aoiw.duostatusbar-1.2.json",
-   "sha256": "008f52d977c1323569f2dd5e763e3c3d055cd735e7fad2e17cc498d83850e790",
+   "file": "packages/aoiw.duostatusbar-2.0.json",
+   "sha256": "3622991d412e06bd79c810a69e54603022dcf51d71ed3edbee63dee292479fd2",
    "icon": "icons/aoiw.duostatusbar.png"
   },
   {
