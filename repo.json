@@ -6,12 +6,12 @@
   {
    "id": "aoiw.snowfall",
    "name": "Snowfall",
-   "version": "1.7",
+   "version": "1.8",
    "author": "Aoiw",
    "description": "Snow falling over the Home Screen (soft particles, follows rotation)",
    "section": "Home Screen",
    "file": "packages/snowfall-1.2.json",
-   "sha256": "0d1381796b118f64280cceab43ce49dfb8e7e109dd196ecd475b7c3a9b343d6c",
+   "sha256": "c795e211b2ba512609ab92e2c268b342806817bccd4fffbd2b21998302852b38",
    "icon": "icons/snowfall.png"
   },
   {
