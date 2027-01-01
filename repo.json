@@ -17,12 +17,12 @@
   {
    "id": "aoiw.whalepet",
    "name": "Whale Pet",
-   "version": "1.5",
+   "version": "1.6",
    "author": "Fengpooiiiu",
-   "description": "鲸鱼娘桌宠（桌面显示、跟桌面旋转；1.5 去掉触摸钩子，修复主屏滑不动）",
+   "description": "鲸鱼娘桌宠：1.6 恢复点按/拖动（实验开关，不挂 UIWindow，不影响主屏滑动）",
    "section": "Home Screen",
    "file": "packages/whalepet-1.0.json",
-   "sha256": "cf84b65242e47452cdccb760d241f07dfc72190e070041e703d63ab0d7d45a6f",
+   "sha256": "5c57ce614d4cdd33b4aa59f290f5f68ba9e1ee3f969b33f9c19a10174e3a6543",
    "icon": "icons/whalepet.png"
   }
  ]
