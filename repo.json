@@ -17,12 +17,12 @@
   {
    "id": "aoiw.whalepet",
    "name": "Whale Pet",
-   "version": "1.19",
+   "version": "1.20",
    "author": "Fengpooiiiu",
-   "description": "鲸鱼娘桌宠 1.19：修复 reply.json 创建，回复通道可用",
+   "description": "鲸鱼娘桌宠 1.20：修复 reply.json 读取导致桌宠不出来，回复通道可用",
    "section": "Home Screen",
    "file": "packages/whalepet-1.0.json",
-   "sha256": "4a98002f681d820ee0c5857a8f23790fd217cfb61fc4ab72b5936978e05abb0f",
+   "sha256": "86c40082a79dccd9345bbd2e8c89f8bbafd51ef4e05ca77d6f61e8087a7ae17c",
    "icon": "icons/whalepet.png"
   }
  ]
