@@ -17,12 +17,12 @@
   {
    "id": "aoiw.whalepet",
    "name": "Whale Pet",
-   "version": "1.10",
+   "version": "1.11",
    "author": "Fengpooiiiu",
-   "description": "鲸鱼娘桌宠 1.10：App 里也显示（悬浮窗）、流畅浮动、点按/拖动、HTTP 连接探测",
+   "description": "鲸鱼娘桌宠 1.11：和 DSH 联动（读事件文件换表情/冒气泡）",
    "section": "Home Screen",
    "file": "packages/whalepet-1.0.json",
-   "sha256": "2e315fa67835c2b93bd6d194a5c898b4b70391bccfeccb735350f61b4d45aa09",
+   "sha256": "d4898c9305fa4b9a4e2c54a8ea953daa8b71aab565c848c390717bb4d09f2a95",
    "icon": "icons/whalepet.png"
   }
  ]
