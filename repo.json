@@ -6,12 +6,12 @@
   {
    "id": "aoiw.snowfall",
    "name": "Snowfall",
-   "version": "1.13",
+   "version": "1.14",
    "author": "Aoiw",
-   "description": "Soft snow behind icons + snowflakes that fall onto app icons and settle where they land",
+   "description": "Soft snow behind icons + snow falling onto app icons; 1.14 fixes runaway caps scheduling",
    "section": "Home Screen",
    "file": "packages/snowfall-1.2.json",
-   "sha256": "acde7d61724a33d235c9e94ccebe80b68765158f4520e7ad8ac9f5e51058561b",
+   "sha256": "d3e5c2059af864595f3824fe4482c84041f229a8658380df97e07dcdde686c6f",
    "icon": "icons/snowfall.png"
   },
   {
