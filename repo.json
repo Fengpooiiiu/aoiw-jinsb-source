@@ -17,12 +17,12 @@
   {
    "id": "aoiw.whalepet",
    "name": "Whale Pet",
-   "version": "1.9",
+   "version": "1.10",
    "author": "Fengpooiiiu",
-   "description": "鲸鱼娘桌宠 1.9：修复关闭触摸开关后点击桌宠的崩溃隐患",
+   "description": "鲸鱼娘桌宠 1.10：App 里也显示（悬浮窗）、流畅浮动、点按/拖动、HTTP 连接探测",
    "section": "Home Screen",
    "file": "packages/whalepet-1.0.json",
-   "sha256": "467cc398c4175a7c9b212bf4d917a96eb53badb23e2451da22398211e4d94077",
+   "sha256": "2e315fa67835c2b93bd6d194a5c898b4b70391bccfeccb735350f61b4d45aa09",
    "icon": "icons/whalepet.png"
   }
  ]
