@@ -6,12 +6,12 @@
   {
    "id": "aoiw.snowfall",
    "name": "Snowfall",
-   "version": "1.12",
+   "version": "1.13",
    "author": "Aoiw",
-   "description": "Snow falling over the Home Screen (soft particles, follows rotation)",
+   "description": "Soft snow behind icons + snowflakes that fall onto app icons and settle where they land",
    "section": "Home Screen",
    "file": "packages/snowfall-1.2.json",
-   "sha256": "69abe0a56483ab000007a325a44f756337da3746a3f734f0f76874e90ca4aa0f",
+   "sha256": "acde7d61724a33d235c9e94ccebe80b68765158f4520e7ad8ac9f5e51058561b",
    "icon": "icons/snowfall.png"
   },
   {
