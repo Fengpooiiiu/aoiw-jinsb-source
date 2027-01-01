@@ -1,6 +1,6 @@
 {
  "name": "Fengpooiiiu 的源",
- "description": "个人自用的 jinsb 源：Snowfall（下雪）+ Whale Pet（鲸鱼娘桌宠）。",
+ "description": "个人自用的 jinsb 源：Snowfall（下雪）+ Whale Pet（鲸鱼娘桌宠）+ DSH Guard（DSH 后台保活）。",
  "icon": "icon.png",
  "packages": [
   {
@@ -24,6 +24,17 @@
    "file": "packages/whalepet-1.0.json",
    "sha256": "86c40082a79dccd9345bbd2e8c89f8bbafd51ef4e05ca77d6f61e8087a7ae17c",
    "icon": "icons/whalepet.png"
+  },
+  {
+   "id": "aoiw.dshguard",
+   "name": "DSH 后台保活",
+   "version": "1.0",
+   "author": "Fengpooiiiu",
+   "description": "给 DshIOS App 注入的静音音频后台保活，防止 DSH 被 iOS 挂起",
+   "section": "System",
+   "file": "packages/dshguard-1.0.json",
+   "sha256": "c1908f8395895c2140b65f4a311f1217f8a7dd7a05ab5f8ee496b529b77d4efd",
+   "icon": "icons/dshguard.png"
   }
  ]
 }
