@@ -6,12 +6,12 @@
   {
    "id": "aoiw.snowfall",
    "name": "Snowfall",
-   "version": "1.16",
+   "version": "1.18",
    "author": "Aoiw",
-   "description": "Winter mood: snow cover on every icon + soft snowflakes falling in front of icons",
+   "description": "主屏飘雪 + 图标顶部沿边框雪盖（中文设置，不超出方框）",
    "section": "Home Screen",
    "file": "packages/snowfall-1.2.json",
-   "sha256": "6c638f5b0f81ebda4bc7463c4e5c172cc84e846aae94e93885d1e1fb8242379f",
+   "sha256": "97b5e6257466e783a0e77d448018784d649f869f29f9b4f93998c54d965e2559",
    "icon": "icons/snowfall.png"
   },
   {
