@@ -17,12 +17,12 @@
   {
    "id": "aoiw.whalepet",
    "name": "Whale Pet",
-   "version": "1.12",
+   "version": "1.13",
    "author": "Fengpooiiiu",
-   "description": "鲸鱼娘桌宠 1.12：恢复分区触摸（头/肚子/尾巴各对应专属动作和台词）",
+   "description": "鲸鱼娘桌宠 1.13：加长按截屏（按住约 0.8 秒），分区触摸和连戳 5 下保留",
    "section": "Home Screen",
    "file": "packages/whalepet-1.0.json",
-   "sha256": "46863b3bd23b69f49d83688a694c7506ff48d7ab5613afa75f06ed81faf2cbcd",
+   "sha256": "a3f6ad280c354fdbcdd8ae7bedc867e15a68231c89c5a77eb335c179cb24ee55",
    "icon": "icons/whalepet.png"
   }
  ]
