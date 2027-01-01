@@ -17,12 +17,12 @@
   {
    "id": "aoiw.whalepet",
    "name": "Whale Pet",
-   "version": "1.15",
+   "version": "1.16",
    "author": "Fengpooiiiu",
-   "description": "鲸鱼娘桌宠 1.15：长按静默截屏，优先 JPEG 编码，写出 shot.jpg",
+   "description": "鲸鱼娘桌宠 1.16：长按静默截屏，保存到固定目录 WhalePet/shots/shot.jpg",
    "section": "Home Screen",
    "file": "packages/whalepet-1.0.json",
-   "sha256": "cfef1658c465628d53d3ac64bc311a7dea248d86b7ef36acaa330af5acebcecb",
+   "sha256": "f7b89f77085d36e41428b92e730b940bdb6d21daab64647ec5d43d59aa840c80",
    "icon": "icons/whalepet.png"
   }
  ]
