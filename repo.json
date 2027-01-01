@@ -17,12 +17,12 @@
   {
    "id": "aoiw.whalepet",
    "name": "Whale Pet",
-   "version": "1.11",
+   "version": "1.12",
    "author": "Fengpooiiiu",
-   "description": "鲸鱼娘桌宠 1.11：和 DSH 联动（读事件文件换表情/冒气泡）",
+   "description": "鲸鱼娘桌宠 1.12：恢复分区触摸（头/肚子/尾巴各对应专属动作和台词）",
    "section": "Home Screen",
    "file": "packages/whalepet-1.0.json",
-   "sha256": "d4898c9305fa4b9a4e2c54a8ea953daa8b71aab565c848c390717bb4d09f2a95",
+   "sha256": "46863b3bd23b69f49d83688a694c7506ff48d7ab5613afa75f06ed81faf2cbcd",
    "icon": "icons/whalepet.png"
   }
  ]
