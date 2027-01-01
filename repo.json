@@ -17,12 +17,12 @@
   {
    "id": "aoiw.whalepet",
    "name": "Whale Pet",
-   "version": "1.6",
+   "version": "1.7",
    "author": "Fengpooiiiu",
-   "description": "鲸鱼娘桌宠：1.6 恢复点按/拖动（实验开关，不挂 UIWindow，不影响主屏滑动）",
+   "description": "鲸鱼娘桌宠 1.7：修复触摸钩子导致 SpringBoard 崩溃，点按/拖动默认关闭",
    "section": "Home Screen",
    "file": "packages/whalepet-1.0.json",
-   "sha256": "5c57ce614d4cdd33b4aa59f290f5f68ba9e1ee3f969b33f9c19a10174e3a6543",
+   "sha256": "6df8eb58c4c7f0b2213ce1859304c566270983caad91966f145b23a306c31185",
    "icon": "icons/whalepet.png"
   }
  ]
