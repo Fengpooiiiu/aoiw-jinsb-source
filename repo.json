@@ -35,6 +35,16 @@
    "file": "packages/dshguard-1.0.json",
    "sha256": "c1908f8395895c2140b65f4a311f1217f8a7dd7a05ab5f8ee496b529b77d4efd",
    "icon": "icons/dshguard.png"
+  },
+  {
+   "id": "aoiw.sstest",
+   "name": "截屏测速",
+   "version": "1.0",
+   "author": "Fengpooiiiu",
+   "description": "测 jinsb 截屏接口在和平精英里最快能多快（注入后第 6/30 秒自动跑，结果写日志 SSTest 行）",
+   "section": "System",
+   "file": "packages/sstest-1.0.json",
+   "sha256": "fb4276c8a80620834a972fae5fea6606df0c7aad852edb59705e813ceaa0f68b"
   }
  ]
 }
