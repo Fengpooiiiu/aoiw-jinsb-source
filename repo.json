@@ -17,12 +17,12 @@
   {
    "id": "aoiw.whalepet",
    "name": "Whale Pet",
-   "version": "1.7",
+   "version": "1.8",
    "author": "Fengpooiiiu",
-   "description": "鲸鱼娘桌宠 1.7：修复触摸钩子导致 SpringBoard 崩溃，点按/拖动默认关闭",
+   "description": "鲸鱼娘桌宠（需另装 Whale Pet 素材包，见 README）",
    "section": "Home Screen",
    "file": "packages/whalepet-1.0.json",
-   "sha256": "6df8eb58c4c7f0b2213ce1859304c566270983caad91966f145b23a306c31185",
+   "sha256": "c04e53a42c0a96501e29020190abaefaa9185c1ac6198e6e4b00692f00738760",
    "icon": "icons/whalepet.png"
   }
  ]
