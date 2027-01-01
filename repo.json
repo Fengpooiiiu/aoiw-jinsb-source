@@ -6,12 +6,12 @@
   {
    "id": "aoiw.snowfall",
    "name": "Snowfall",
-   "version": "1.15",
+   "version": "1.16",
    "author": "Aoiw",
-   "description": "Soft snow behind icons + smaller snow clumps that fall onto app icons and settle where they land",
+   "description": "Winter mood: snow cover on every icon + soft snowflakes falling in front of icons",
    "section": "Home Screen",
    "file": "packages/snowfall-1.2.json",
-   "sha256": "4e1396fdac6af814a6fe71dad9e83de93a83393bc73282bbcb6b34d79d3ce9c3",
+   "sha256": "6c638f5b0f81ebda4bc7463c4e5c172cc84e846aae94e93885d1e1fb8242379f",
    "icon": "icons/snowfall.png"
   },
   {
