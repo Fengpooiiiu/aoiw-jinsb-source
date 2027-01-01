@@ -17,12 +17,12 @@
   {
    "id": "aoiw.whalepet",
    "name": "Whale Pet",
-   "version": "1.8",
+   "version": "1.9",
    "author": "Fengpooiiiu",
-   "description": "鲸鱼娘桌宠（需另装 Whale Pet 素材包，见 README）",
+   "description": "鲸鱼娘桌宠 1.9：修复关闭触摸开关后点击桌宠的崩溃隐患",
    "section": "Home Screen",
    "file": "packages/whalepet-1.0.json",
-   "sha256": "c04e53a42c0a96501e29020190abaefaa9185c1ac6198e6e4b00692f00738760",
+   "sha256": "467cc398c4175a7c9b212bf4d917a96eb53badb23e2451da22398211e4d94077",
    "icon": "icons/whalepet.png"
   }
  ]
